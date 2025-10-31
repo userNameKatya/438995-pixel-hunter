@@ -1,4 +1,4 @@
-import startOverTemplate from './start_over_template';
+import startOverTemplate from './start_over_template.js';
 
 const header = (data) => {
   const element = `<header class="header">

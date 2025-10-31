@@ -1,5 +1,5 @@
-import AbstractView from './abstract_view';
-import footer from '../templates/footer';
+import AbstractView from './abstract_view.js';
+import footer from '../templates/footer.js';
 
 class IntroView extends AbstractView {
   get template() {

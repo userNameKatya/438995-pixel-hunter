@@ -1,13 +1,13 @@
-import {setCurrentState} from '../utils/set_current_state';
-import getCorrectAnswer from '../utils/get_correct_answer';
-import FindByTypeView from '../views/find_by_type';
-import {AnswersDescribe} from '../data/constants';
-import GuessTypeView from '../views/guess_type';
-import {QuestionType} from '../data/constants';
-import changeView from '../utils/change_view';
-import StatsGame from '../model/stats_game';
-import DataGame from '../model/data_game';
-import Application from './application';
+import {setCurrentState} from '../utils/set_current_state.js';
+import getCorrectAnswer from '../utils/get_correct_answer.js';
+import FindByTypeView from '../views/find_by_type.js';
+import {AnswersDescribe} from '../data/constants.js';
+import GuessTypeView from '../views/guess_type.js';
+import {QuestionType} from '../data/constants.js';
+import changeView from '../utils/change_view.js';
+import StatsGame from '../model/stats_game.js';
+import DataGame from '../model/data_game.js';
+import Application from './application.js';
 
 class GamePresenter {
   constructor(state) {

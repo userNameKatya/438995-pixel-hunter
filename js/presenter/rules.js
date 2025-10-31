@@ -1,7 +1,7 @@
-import Application from '../presenter/application';
-import initialState from '../data/initial_state';
-import changeView from '../utils/change_view';
-import RulesView from '../views/rules';
+import Application from '../presenter/application.js';
+import initialState from '../data/initial_state.js';
+import changeView from '../utils/change_view.js';
+import RulesView from '../views/rules.js';
 
 export default class Rules {
   constructor() {

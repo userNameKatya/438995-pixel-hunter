@@ -1,4 +1,4 @@
-import {AnswersDescribe} from '../data/constants';
+import {AnswersDescribe} from '../data/constants.js';
 
 const setLivesCount = (state, answer) => {
   if (answer) {

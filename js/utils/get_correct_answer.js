@@ -1,4 +1,4 @@
-import {QuestionType} from '../data/constants';
+import {QuestionType} from '../data/constants.js';
 
 const getCorrectAnswer = function (data, userAnswers) {
   let trueAnswer = false;

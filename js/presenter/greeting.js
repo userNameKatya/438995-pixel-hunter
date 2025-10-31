@@ -1,6 +1,6 @@
-import Application from '../presenter/application';
-import changeView from '../utils/change_view';
-import GreetingView from '../views/greeting';
+import Application from '../presenter/application.js';
+import changeView from '../utils/change_view.js';
+import GreetingView from '../views/greeting.js';
 
 export default class Greeting {
   constructor(crossfade) {

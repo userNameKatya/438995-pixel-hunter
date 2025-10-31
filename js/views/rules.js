@@ -1,7 +1,7 @@
-import startOverTemplate from '../templates/start_over_template';
-import AbstractView from './abstract_view';
-import footer from '../templates/footer';
-import restart from '../utils/restart';
+import startOverTemplate from '../templates/start_over_template.js';
+import AbstractView from './abstract_view.js';
+import footer from '../templates/footer.js';
+import restart from '../utils/restart.js';
 
 class RulesView extends AbstractView {
   get template() {

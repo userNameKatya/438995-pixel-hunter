@@ -1,4 +1,4 @@
-import {StatsUrl} from '../data/constants';
+import {StatsUrl} from '../data/constants.js';
 
 class StatsGame {
   getStats(userName) {

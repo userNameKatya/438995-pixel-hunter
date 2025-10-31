@@ -1,9 +1,9 @@
-import {ControllerId} from '../data/constants';
-import Greeting from '../presenter/greeting';
-import Intro from '../presenter/intro';
-import Rules from '../presenter/rules';
-import Stats from '../presenter/stats';
-import Game from '../presenter/game';
+import {ControllerId} from '../data/constants.js';
+import Greeting from '../presenter/greeting.js';
+import Intro from '../presenter/intro.js';
+import Rules from '../presenter/rules.js';
+import Stats from '../presenter/stats.js';
+import Game from '../presenter/game.js';
 
 class Application {
   constructor() {

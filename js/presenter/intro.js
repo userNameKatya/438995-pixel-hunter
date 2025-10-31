@@ -1,7 +1,7 @@
-import Application from '../presenter/application';
-import changeView from '../utils/change_view';
-import DataGame from '../model/data_game';
-import IntroView from '../views/intro';
+import Application from '../presenter/application.js';
+import changeView from '../utils/change_view.js';
+import DataGame from '../model/data_game.js';
+import IntroView from '../views/intro.js';
 
 export default class Intro {
   constructor() {

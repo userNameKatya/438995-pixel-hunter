@@ -1,7 +1,7 @@
-import Application from '../presenter/application';
-import changeView from '../utils/change_view';
-import StatsGame from '../model/stats_game';
-import StatsView from '../views/stats';
+import Application from '../presenter/application.js';
+import changeView from '../utils/change_view.js';
+import StatsGame from '../model/stats_game.js';
+import StatsView from '../views/stats.js';
 
 export default class Stats {
   constructor(userName) {

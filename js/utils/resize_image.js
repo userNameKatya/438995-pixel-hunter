@@ -1,4 +1,4 @@
-import {QuestionType} from '../data/constants';
+import {QuestionType} from '../data/constants.js';
 
 const sizeByType = {
   [QuestionType.TWO_OF_TWO]: {width: 468, height: 458},

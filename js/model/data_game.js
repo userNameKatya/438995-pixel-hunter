@@ -1,4 +1,4 @@
-import {AnswerValues, DataUrl, QuestionType} from '../data/constants';
+import {AnswerValues, DataUrl, QuestionType} from '../data/constants.js';
 
 export default class DataGame {
   constructor() {

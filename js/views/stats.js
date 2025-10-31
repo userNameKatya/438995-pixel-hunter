@@ -1,8 +1,8 @@
-import startOverTemplate from '../templates/start_over_template';
-import {AnswersDescribe} from '../data/constants';
-import AbstractView from './abstract_view';
-import footer from '../templates/footer';
-import restart from '../utils/restart';
+import startOverTemplate from '../templates/start_over_template.js';
+import {AnswersDescribe} from '../data/constants.js';
+import AbstractView from './abstract_view.js';
+import footer from '../templates/footer.js';
+import restart from '../utils/restart.js';
 
 class StatsView extends AbstractView {
   get template() {
